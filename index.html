@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎓 Brevet — Révisions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== ÉCRAN 1 : Accueil / Saisie du pseudo ===== -->
+  <div id="ecran-accueil" class="ecran actif">
+    <div class="accueil-container">
+      <div class="accueil-logo">🎓</div>
+      <h1 class="accueil-titre">Brevet</h1>
+      <p class="accueil-sous-titre">Prépare ton brevet de façon fun et efficace !</p>
+      <div class="pseudo-form">
+        <label for="pseudo-input">Comment tu t'appelles ?</label>
+        <input
+          type="text"
+          id="pseudo-input"
+          placeholder="Entre ton prénom..."
+          maxlength="20"
+          autocomplete="off"
+          autofocus
+        >
+        <button id="btn-commencer" class="btn-principal">C'est parti ! 🚀</button>
+      </div>
+      <p class="accueil-info">Ta progression sera sauvegardée automatiquement 💾</p>
+    </div>
+  </div>
+
+  <!-- ===== ÉCRAN 2 : Tableau de bord ===== -->
+  <div id="ecran-dashboard" class="ecran">
+    <header class="header">
+      <div class="header-gauche">
+        <span class="header-logo">🎓</span>
+        <span class="header-titre">Brevet</span>
+      </div>
+      <div class="header-droite">
+        <span id="header-pseudo" class="header-pseudo"></span>
+        <button id="btn-changer-pseudo" class="btn-lien" title="Changer de profil">✏️</button>
+      </div>
+    </header>
+
+    <main class="dashboard-main">
+      <!-- Barre de progression globale -->
+      <div class="progression-globale">
+        <div class="progression-texte">
+          <span>Ta progression</span>
+          <span id="progression-pct">0%</span>
+        </div>
+        <div class="barre-conteneur">
+          <div id="barre-progression-globale" class="barre-remplissage" style="width:0%"></div>
+        </div>
+      </div>
+
+      <!-- Section chapitres -->
+      <section class="section-dashboard">
+        <h2 class="section-titre">📚 Chapitres</h2>
+        <div id="grille-chapitres" class="grille-chapitres">
+          <!-- Généré dynamiquement par app.js -->
+        </div>
+      </section>
+
+      <!-- Section jeux -->
+      <section class="section-dashboard">
+        <h2 class="section-titre">🎮 Jeux</h2>
+        <div id="grille-jeux" class="grille-jeux">
+          <!-- Généré dynamiquement par app.js -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ===== ÉCRAN 3 : Fiche de cours ===== -->
+  <div id="ecran-cours" class="ecran">
+    <div class="page-header">
+      <button class="btn-retour" id="btn-retour-cours">← Retour</button>
+      <div class="page-header-info">
+        <span id="cours-emoji" class="page-emoji"></span>
+        <h2 id="cours-titre" class="page-titre"></h2>
+      </div>
+    </div>
+
+    <div id="cours-contenu" class="cours-contenu">
+      <!-- Généré dynamiquement -->
+    </div>
+
+    <div class="cours-footer">
+      <button id="btn-lancer-quiz" class="btn-principal btn-large">
+        📝 Faire le quiz du chapitre →
+      </button>
+    </div>
+  </div>
+
+  <!-- ===== ÉCRAN 4 : Quiz / Jeu ===== -->
+  <div id="ecran-quiz" class="ecran">
+    <div class="quiz-header">
+      <button class="btn-retour" id="btn-retour-quiz">← Quitter</button>
+      <div class="quiz-progression">
+        <span id="quiz-numero-question" class="quiz-num">1 / 10</span>
+        <div class="barre-conteneur quiz-barre">
+          <div id="barre-quiz" class="barre-remplissage" style="width:0%"></div>
+        </div>
+      </div>
+      <span id="quiz-score-live" class="quiz-score-live">0 ✓</span>
+    </div>
+
+    <div class="quiz-zone">
+      <!-- Badge du type de question -->
+      <div id="quiz-type-badge" class="quiz-badge"></div>
+
+      <!-- Question principale -->
+      <div id="quiz-question-texte" class="quiz-question"></div>
+
+      <!-- Zone de réponse (adaptée selon le type) -->
+      <div id="quiz-zone-reponse" class="quiz-reponses"></div>
+
+      <!-- Feedback après réponse -->
+      <div id="quiz-feedback" class="quiz-feedback" style="display:none">
+        <span id="quiz-feedback-icone"></span>
+        <span id="quiz-feedback-texte"></span>
+      </div>
+
+      <!-- Bouton suivant -->
+      <button id="btn-suivant" class="btn-principal btn-suivant" style="display:none">
+        Suivant →
+      </button>
+
+      <!-- Bouton vérifier (pour chronologie) -->
+      <button id="btn-verifier" class="btn-principal btn-verifier" style="display:none">
+        ✅ Vérifier mon ordre
+      </button>
+    </div>
+  </div>
+
+  <!-- ===== ÉCRAN 5 : Résultats ===== -->
+  <div id="ecran-resultats" class="ecran">
+    <div class="resultats-container">
+      <div id="resultats-etoiles" class="resultats-etoiles"></div>
+      <h2 id="resultats-titre" class="resultats-titre"></h2>
+      <div id="resultats-score" class="resultats-score"></div>
+      <p id="resultats-message" class="resultats-message"></p>
+
+      <!-- Résumé détaillé -->
+      <div id="resultats-detail" class="resultats-detail"></div>
+
+      <div class="resultats-actions">
+        <button id="btn-rejouer" class="btn-secondaire">🔄 Rejouer</button>
+        <button id="btn-retour-home" class="btn-principal">🏠 Accueil</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (ordre important : storage → quiz → app) -->
+  <script src="js/storage.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

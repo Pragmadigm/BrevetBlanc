@@ -1,0 +1,730 @@
+{
+  "chapitres": {
+    "ch1": {
+      "qcm": [
+        {
+          "question": "Qui est assassiné à Sarajevo le 28 juin 1914, déclenchant la 1ère GM ?",
+          "choix": ["Le roi de France", "François Ferdinand", "Guillaume II", "Nicolas II"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "Quel traité met fin à la 1ère Guerre mondiale ?",
+          "choix": ["Traité de Paris", "Traité de Versailles", "Traité de Vienne", "Traité de Berlin"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "Comment appelle-t-on les femmes qui travaillaient dans les usines d'armement ?",
+          "choix": ["Poilues", "Miliciennes", "Munitionnettes", "Résistantes"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Quelle est la date de l'armistice de la 1ère Guerre mondiale ?",
+          "choix": ["11 novembre 1918", "8 mai 1918", "11 novembre 1919", "28 juin 1919"],
+          "bonne_reponse": 0
+        },
+        {
+          "question": "La Triple Entente regroupe :",
+          "choix": ["France, Allemagne, Russie", "France, Royaume-Uni, Russie", "France, Italie, Espagne", "Allemagne, Autriche, Turquie"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "Quel nom donne-t-on aux soldats français dans les tranchées ?",
+          "choix": ["Grognards", "Zouaves", "Poilus", "Bolcheviks"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Le génocide arménien (1915) fait environ combien de morts ?",
+          "choix": ["300 000", "6 millions", "1,3 million", "500 000"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "La bataille de Verdun est le symbole de :",
+          "choix": ["La guerre de mouvement", "La guerre de tranchées", "La fin du conflit", "L'entrée des États-Unis"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "En quelle année est signé le Traité de Versailles ?",
+          "choix": ["1918", "1919", "1920", "1921"],
+          "bonne_reponse": 1
+        }
+      ],
+      "vrai_faux": [
+        {
+          "affirmation": "La bataille de Verdun a lieu en 1916.",
+          "reponse": true,
+          "explication": "Verdun se déroule bien en 1916, symbole de la guerre de tranchées."
+        },
+        {
+          "affirmation": "La Révolution russe d'Octobre a lieu en 1918.",
+          "reponse": false,
+          "explication": "La Révolution d'Octobre a lieu en 1917, pas en 1918."
+        },
+        {
+          "affirmation": "La Triple Entente regroupe la France, l'Allemagne et la Russie.",
+          "reponse": false,
+          "explication": "La Triple Entente réunit la France, le Royaume-Uni et la Russie. L'Allemagne fait partie de l'autre camp."
+        },
+        {
+          "affirmation": "Les munitionnettes travaillaient dans les hôpitaux.",
+          "reponse": false,
+          "explication": "Les munitionnettes travaillaient dans les usines d'armement, pas les hôpitaux."
+        },
+        {
+          "affirmation": "L'armistice de la 1ère GM est signé le 11 novembre 1918.",
+          "reponse": true,
+          "explication": "Exact ! Le 11 novembre 1918 est la date de l'armistice, fêtée encore aujourd'hui."
+        },
+        {
+          "affirmation": "Le génocide arménien débute en 1915.",
+          "reponse": true,
+          "explication": "Exact, le génocide arménien débute en 1915 sous l'Empire Ottoman."
+        }
+      ]
+    },
+    "ch2": {
+      "qcm": [
+        {
+          "question": "Quel événement déclenche officiellement la 2ème Guerre mondiale ?",
+          "choix": ["La rafle du Vél d'Hiv", "L'invasion de la Pologne par Hitler", "L'appel du 18 juin", "La bataille de Stalingrad"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "Qu'est-ce que le Blitzkrieg ?",
+          "choix": ["Un type de char d'assaut", "Une stratégie de défense", "Une tactique offensive rapide (chars + avions)", "Un général allemand"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "La Shoah désigne le génocide de quel groupe ?",
+          "choix": ["Les Arméniens", "Les Polonais", "Les Juifs d'Europe", "Les Tziganes"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Combien de Juifs périssent dans la Shoah ?",
+          "choix": ["1,3 million", "6 millions", "3 millions", "10 millions"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "Le débarquement en Normandie a lieu le :",
+          "choix": ["8 mai 1945", "6 juin 1944", "6 juin 1940", "22 juin 1940"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "La bataille de Stalingrad marque un tournant en faveur :",
+          "choix": ["Des Allemands", "Des Japonais", "Des Alliés", "Des Italiens"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Quand l'Allemagne capitule-t-elle ?",
+          "choix": ["6 juin 1944", "8 mai 1945", "2 sept. 1945", "11 nov. 1944"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "Qui forme l'Axe pendant la 2ème GM ?",
+          "choix": ["France, Royaume-Uni, URSS", "Allemagne, Italie, Japon", "USA, France, Russie", "Allemagne, France, Espagne"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "En quelle année la 2ème Guerre mondiale commence-t-elle ?",
+          "choix": ["1937", "1938", "1939", "1940"],
+          "bonne_reponse": 2
+        }
+      ],
+      "vrai_faux": [
+        {
+          "affirmation": "Le Blitzkrieg est une stratégie de défense allemande.",
+          "reponse": false,
+          "explication": "Le Blitzkrieg est une tactique OFFENSIVE (attaque rapide), pas une stratégie de défense."
+        },
+        {
+          "affirmation": "La bataille de Stalingrad est une victoire pour les Allemands.",
+          "reponse": false,
+          "explication": "C'est une victoire soviétique qui marque le tournant de la guerre en faveur des Alliés."
+        },
+        {
+          "affirmation": "La Shoah est le génocide des Juifs organisé par les nazis.",
+          "reponse": true,
+          "explication": "Exact. Le terme hébreu Shoah signifie 'catastrophe' et désigne ce génocide."
+        },
+        {
+          "affirmation": "Le débarquement en Normandie a lieu le 6 juin 1944.",
+          "reponse": true,
+          "explication": "Exact ! Le D-Day, le 6 juin 1944, marque le début de la libération de la France."
+        },
+        {
+          "affirmation": "L'Allemagne capitule le 8 mai 1945.",
+          "reponse": true,
+          "explication": "Exact. Le 8 mai 1945 est encore aujourd'hui un jour férié en France (Victoire 1945)."
+        },
+        {
+          "affirmation": "Les États-Unis font partie de l'Axe pendant la 2ème GM.",
+          "reponse": false,
+          "explication": "Les États-Unis font partie des Alliés. L'Axe regroupe l'Allemagne, l'Italie et le Japon."
+        }
+      ]
+    },
+    "ch3": {
+      "qcm": [
+        {
+          "question": "Qui dirige le régime de Vichy à partir de 1940 ?",
+          "choix": ["De Gaulle", "Jean Moulin", "Pétain", "Churchill"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Depuis quelle ville De Gaulle lance-t-il son appel le 18 juin 1940 ?",
+          "choix": ["Paris", "Bordeaux", "Londres", "Alger"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "La rafle du Vél d'Hiv a lieu les :",
+          "choix": ["6-7 juin 1944", "16-17 juillet 1942", "22-23 juin 1940", "18-19 juin 1940"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "Combien de Juifs sont arrêtés lors de la rafle du Vél d'Hiv ?",
+          "choix": ["6 000", "300", "13 000", "45 000"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Que signifie STO ?",
+          "choix": ["Service du Travail Obligatoire", "Syndicat des Travailleurs Ouvriers", "Section de Territoire Occupé", "Service de Transmission Officiel"],
+          "bonne_reponse": 0
+        },
+        {
+          "question": "Qui crée le CNR en 1943 ?",
+          "choix": ["De Gaulle", "Pétain", "Jean Moulin", "Churchill"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Comment appelle-t-on les résistants cachés dans les campagnes ?",
+          "choix": ["FFL", "CNR", "Maquis", "STO"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "La Collaboration désigne :",
+          "choix": ["La résistance contre les nazis", "La coopération avec les nazis", "La fuite vers Londres", "La formation d'un gouvernement en exil"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "Que signifie FFL ?",
+          "choix": ["Forces Françaises Libres", "Front Français de Libération", "Forces de Frappe Légère", "Fédération Française de Lutte"],
+          "bonne_reponse": 0
+        }
+      ],
+      "vrai_faux": [
+        {
+          "affirmation": "La rafle du Vél d'Hiv est organisée par la police française.",
+          "reponse": true,
+          "explication": "Oui, la police française, sous les ordres de Vichy, a arrêté les Juifs lors de cette rafle."
+        },
+        {
+          "affirmation": "De Gaulle appelle à résister depuis Bordeaux le 18 juin 1940.",
+          "reponse": false,
+          "explication": "L'appel du 18 juin est lancé depuis Londres, pas Bordeaux."
+        },
+        {
+          "affirmation": "Jean Moulin crée le CNR en 1943.",
+          "reponse": true,
+          "explication": "Exact. Jean Moulin unifie toute la Résistance intérieure au sein du CNR en 1943."
+        },
+        {
+          "affirmation": "L'armistice du 22 juin 1940 divise la France en deux zones.",
+          "reponse": true,
+          "explication": "Exact : zone occupée (nord) contrôlée par les Allemands, et zone libre (sud) sous Vichy."
+        },
+        {
+          "affirmation": "Le maquis désigne des résistants cachés dans les villes.",
+          "reponse": false,
+          "explication": "Le maquis désigne les résistants cachés dans les campagnes, forêts et montagnes."
+        }
+      ]
+    },
+    "ch4": {
+      "qcm": [
+        {
+          "question": "Quand est créée la CECA (1er organisme européen) ?",
+          "choix": ["1945", "1951", "1957", "1962"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "Le Traité de Rome (1957) crée :",
+          "choix": ["L'OTAN", "L'ONU", "La CEE", "L'UE"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Le Traité de Maastricht (1992) crée :",
+          "choix": ["La CEE", "La CECA", "L'OTAN", "L'Union Européenne"],
+          "bonne_reponse": 3
+        },
+        {
+          "question": "Qu'est-ce que le programme Erasmus ?",
+          "choix": ["Une aide aux agriculteurs", "Un programme d'échange étudiant", "Un fonds régional", "Une monnaie européenne"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "L'Euro est mis en circulation en :",
+          "choix": ["1992", "1999", "2002", "2007"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Que signifie FEDER ?",
+          "choix": ["Fonds Européen de Développement Régional", "Fédération Européenne des États et Régions", "Fonds Économique de Développement Rural", "Forum Européen des Droits"],
+          "bonne_reponse": 0
+        },
+        {
+          "question": "Combien de pays membres compte l'UE aujourd'hui ?",
+          "choix": ["6", "15", "27", "35"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "La PAC (Politique Agricole Commune) aide principalement :",
+          "choix": ["Les étudiants", "Les chômeurs", "Les agriculteurs", "Les régions pauvres"],
+          "bonne_reponse": 2
+        }
+      ],
+      "vrai_faux": [
+        {
+          "affirmation": "La CEE est créée par le Traité de Rome en 1957.",
+          "reponse": true,
+          "explication": "Exact. Le Traité de Rome (1957) instaure la CEE entre 6 pays fondateurs."
+        },
+        {
+          "affirmation": "Le Traité de Maastricht est signé en 1989.",
+          "reponse": false,
+          "explication": "Le Traité de Maastricht est signé en 1992, pas 1989 (1989 = chute du mur de Berlin)."
+        },
+        {
+          "affirmation": "L'UE compte actuellement 27 États membres.",
+          "reponse": true,
+          "explication": "Exact. Depuis le Brexit (sortie du Royaume-Uni en 2020), l'UE compte 27 membres."
+        },
+        {
+          "affirmation": "Erasmus est un programme d'aide aux agriculteurs.",
+          "reponse": false,
+          "explication": "Erasmus est un programme de mobilité pour les étudiants européens."
+        },
+        {
+          "affirmation": "L'Euro est mis en circulation en 2002.",
+          "reponse": true,
+          "explication": "Exact. Les pièces et billets en euros sont entrés en circulation le 1er janvier 2002."
+        }
+      ]
+    },
+    "ch5": {
+      "qcm": [
+        {
+          "question": "Quand est créée la Ve République ?",
+          "choix": ["1945", "1954", "1958", "1962"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Depuis quelle année le Président est-il élu au suffrage universel direct ?",
+          "choix": ["1958", "1960", "1962", "1969"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Que désigne l'alternance en politique ?",
+          "choix": ["Changer de Premier ministre", "Passer le pouvoir d'une majorité à une autre", "Un coup d'état", "La dissolution du Parlement"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "Quelle est la première alternance de la Ve République (1981) ?",
+          "choix": ["Élection de De Gaulle", "Élection de Chirac", "Élection de Mitterrand (gauche)", "Élection de Pompidou"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "La cohabitation désigne :",
+          "choix": ["Deux présidents au pouvoir", "Le Président et le PM de bords politiques opposés", "Fusion de partis", "Coalition gouvernementale"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "La Constitution de 1958 a été approuvée par :",
+          "choix": ["Élection présidentielle", "Vote du Parlement", "Référendum", "Décret présidentiel"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Qui est à l'origine de la Constitution de 1958 ?",
+          "choix": ["Mitterrand", "De Gaulle", "Pétain", "Chirac"],
+          "bonne_reponse": 1
+        }
+      ],
+      "vrai_faux": [
+        {
+          "affirmation": "La Ve République est créée en 1958 par De Gaulle.",
+          "reponse": true,
+          "explication": "Exact. De Gaulle crée la Ve République en 1958 pour résoudre la crise algérienne."
+        },
+        {
+          "affirmation": "Depuis 1958, le Président est élu directement par les citoyens.",
+          "reponse": false,
+          "explication": "L'élection au suffrage universel direct date de 1962 (référendum voulu par De Gaulle)."
+        },
+        {
+          "affirmation": "L'élection de Mitterrand en 1981 est la 1ère alternance de la Ve République.",
+          "reponse": true,
+          "explication": "Exact. Mitterrand (gauche) succède à Giscard d'Estaing (droite) en 1981."
+        },
+        {
+          "affirmation": "La cohabitation signifie que le Président et le PM sont du même bord politique.",
+          "reponse": false,
+          "explication": "Non, la cohabitation désigne la situation OPPOSÉE : Président et PM de bords différents."
+        }
+      ]
+    },
+    "ch6": {
+      "qcm": [
+        {
+          "question": "Quelle est la devise de la République française ?",
+          "choix": ["Un pour tous, tous pour un", "Liberté, Égalité, Fraternité", "Liberté, Justice, Progrès", "Paix, Justice, Fraternité"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "Que prévoit la parité dans les listes électorales ?",
+          "choix": ["30% de femmes minimum", "50% de femmes et 50% d'hommes", "Vote obligatoire", "Représentation des minorités"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "Qu'est-ce que la laïcité ?",
+          "choix": ["La religion d'État", "L'interdiction des religions", "La neutralité de l'État vis-à-vis des religions", "L'obligation de pratiquer une religion"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Le Front Populaire (1936) instaure notamment :",
+          "choix": ["La Sécurité Sociale", "Les congés payés", "Le suffrage universel", "La Ve République"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "La Sécurité Sociale est créée en :",
+          "choix": ["1936", "1940", "1945", "1958"],
+          "bonne_reponse": 2
+        },
+        {
+          "question": "Quelle est la peine légale pour discrimination ?",
+          "choix": ["1 an et 10 000€", "3 ans et 45 000€", "5 ans et 75 000€", "Uniquement une amende"],
+          "bonne_reponse": 1
+        },
+        {
+          "question": "La PJJ (Protection Judiciaire de la Jeunesse) s'occupe :",
+          "choix": ["Des adultes récidivistes", "Des mineurs en difficulté avec la justice", "Des victimes d'injustice", "Du financement des associations"],
+          "bonne_reponse": 1
+        }
+      ],
+      "vrai_faux": [
+        {
+          "affirmation": "La laïcité interdit la pratique d'une religion.",
+          "reponse": false,
+          "explication": "La laïcité garantit la liberté de conscience et de croyance — elle n'interdit rien, elle impose la neutralité de l'État."
+        },
+        {
+          "affirmation": "Les congés payés sont instaurés en 1936 par le Front Populaire.",
+          "reponse": true,
+          "explication": "Exact. Léon Blum et le Front Populaire instaurent les congés payés et la semaine de 40h en 1936."
+        },
+        {
+          "affirmation": "Le plafond de verre est une vraie barrière physique dans les entreprises.",
+          "reponse": false,
+          "explication": "Le plafond de verre est une barrière INVISIBLE (sociale et culturelle) qui empêche les femmes d'accéder aux hauts postes."
+        },
+        {
+          "affirmation": "La parité impose 50/50 hommes/femmes sur les listes électorales.",
+          "reponse": true,
+          "explication": "Exact. La loi sur la parité oblige les partis à présenter autant de femmes que d'hommes."
+        },
+        {
+          "affirmation": "En France, les droits des femmes de voter datent de 1944.",
+          "reponse": true,
+          "explication": "Exact. Les femmes ont obtenu le droit de vote en France en 1944 (sous De Gaulle à Alger)."
+        }
+      ]
+    }
+  },
+  "jeux": {
+    "qui_suis_je": {
+      "titre": "Qui suis-je ?",
+      "emoji": "🕵️",
+      "description": "Retrouve le personnage historique à partir des indices",
+      "questions": [
+        {
+          "indices": [
+            "Je suis l'archiduc d'Autriche.",
+            "Je suis assassiné à Sarajevo le 28 juin 1914.",
+            "Mon assassinat déclenche la 1ère Guerre mondiale."
+          ],
+          "choix": ["Guillaume II", "François Ferdinand", "Nicolas II", "Clémenceau"],
+          "bonne_reponse": 1
+        },
+        {
+          "indices": [
+            "Je suis russe.",
+            "Je dirige les bolcheviks.",
+            "Je prends le pouvoir lors de la Révolution d'Octobre 1917."
+          ],
+          "choix": ["Staline", "Trotski", "Lénine", "Nicolas II"],
+          "bonne_reponse": 2
+        },
+        {
+          "indices": [
+            "Je suis allemand.",
+            "Je deviens chancelier le 30 janvier 1933.",
+            "Je dirige le parti nazi et organise la Shoah."
+          ],
+          "choix": ["Mussolini", "Pétain", "Hitler", "Staline"],
+          "bonne_reponse": 2
+        },
+        {
+          "indices": [
+            "Je suis italien.",
+            "Je prends le pouvoir en 1922.",
+            "Je suis le fondateur du fascisme."
+          ],
+          "choix": ["Hitler", "Mussolini", "Franco", "Pétain"],
+          "bonne_reponse": 1
+        },
+        {
+          "indices": [
+            "Je suis maréchal de France.",
+            "Je signe l'armistice en juin 1940.",
+            "Je dirige le régime autoritaire de Vichy."
+          ],
+          "choix": ["De Gaulle", "Joffre", "Pétain", "Foch"],
+          "bonne_reponse": 2
+        },
+        {
+          "indices": [
+            "Je suis général français.",
+            "Depuis Londres, j'appelle les Français à résister le 18 juin 1940.",
+            "Je deviendrai plus tard le fondateur de la Ve République."
+          ],
+          "choix": ["Jean Moulin", "De Gaulle", "Mitterrand", "Leclerc"],
+          "bonne_reponse": 1
+        },
+        {
+          "indices": [
+            "Je suis un résistant français.",
+            "Je suis arrêté et torturé par la Gestapo.",
+            "J'unifie la Résistance en créant le CNR en 1943."
+          ],
+          "choix": ["De Gaulle", "Leclerc", "Jean Moulin", "Georges Bidault"],
+          "bonne_reponse": 2
+        },
+        {
+          "indices": [
+            "Je suis tsar de Russie.",
+            "Je suis renversé lors de la Révolution de février 1917.",
+            "Mon abdication met fin à la monarchie en Russie."
+          ],
+          "choix": ["Lénine", "Staline", "Nicolas II", "Kérenski"],
+          "bonne_reponse": 2
+        },
+        {
+          "indices": [
+            "Je dirige l'URSS après la mort de Lénine.",
+            "Mon régime est fondé sur la terreur et les goulags.",
+            "Je combats les Allemands lors de la bataille de Stalingrad."
+          ],
+          "choix": ["Trotski", "Staline", "Khrouchtchev", "Brejnev"],
+          "bonne_reponse": 1
+        },
+        {
+          "indices": [
+            "Je suis président du Conseil français.",
+            "Je signe le Traité de Versailles en 1919.",
+            "On me surnomme 'le Tigre'."
+          ],
+          "choix": ["Poincaré", "Joffre", "Clémenceau", "Briand"],
+          "bonne_reponse": 2
+        }
+      ]
+    },
+    "chronologie": {
+      "titre": "La Frise du Temps",
+      "emoji": "📅",
+      "description": "Remets ces événements dans l'ordre chronologique",
+      "questions": [
+        {
+          "consigne": "Clique sur les événements dans l'ordre chronologique (du plus ancien au plus récent)",
+          "evenements": [
+            {"texte": "Assassinat de François Ferdinand à Sarajevo", "ordre": 1},
+            {"texte": "Révolution d'Octobre en Russie", "ordre": 2},
+            {"texte": "Armistice de la 1ère Guerre mondiale", "ordre": 3},
+            {"texte": "Traité de Versailles", "ordre": 4},
+            {"texte": "Hitler nommé chancelier d'Allemagne", "ordre": 5},
+            {"texte": "Invasion de la Pologne — début de la 2ème GM", "ordre": 6},
+            {"texte": "Appel du 18 juin de De Gaulle", "ordre": 7},
+            {"texte": "Rafle du Vél d'Hiv", "ordre": 8},
+            {"texte": "Création du CNR par Jean Moulin", "ordre": 9},
+            {"texte": "Débarquement en Normandie", "ordre": 10},
+            {"texte": "Capitulation de l'Allemagne", "ordre": 11},
+            {"texte": "Traité de Rome — création de la CEE", "ordre": 12},
+            {"texte": "Traité de Maastricht — création de l'UE", "ordre": 13}
+          ]
+        }
+      ]
+    },
+    "definitions": {
+      "titre": "Le Dictionnaire",
+      "emoji": "📖",
+      "description": "Associe chaque mot à sa bonne définition",
+      "questions": [
+        {
+          "mot": "Guerre totale",
+          "choix": [
+            "Conflit limité à deux armées sur un front précis",
+            "Conflit qui mobilise toutes les ressources d'un État pour vaincre",
+            "Guerre menée uniquement par des soldats professionnels",
+            "Conflit opposant toutes les nations du monde"
+          ],
+          "bonne_reponse": 1
+        },
+        {
+          "mot": "Blitzkrieg",
+          "choix": [
+            "Stratégie de défense en profondeur",
+            "Guerre de tranchées prolongée",
+            "Tactique offensive rapide combinant chars et avions",
+            "Bombardement aérien massif des villes"
+          ],
+          "bonne_reponse": 2
+        },
+        {
+          "mot": "Collaboration",
+          "choix": [
+            "Résistance passive contre l'occupant nazi",
+            "Politique d'aide et de coopération avec l'occupant nazi",
+            "Fuite vers l'Angleterre pour continuer le combat",
+            "Alliance militaire entre la France et l'Allemagne"
+          ],
+          "bonne_reponse": 1
+        },
+        {
+          "mot": "Shoah",
+          "choix": [
+            "Génocide des Arméniens par l'Empire Ottoman",
+            "Guerre éclair allemande en 1940",
+            "Génocide des Juifs d'Europe par les nazis (~6 millions de victimes)",
+            "Exode des populations civiles françaises en 1940"
+          ],
+          "bonne_reponse": 2
+        },
+        {
+          "mot": "Laïcité",
+          "choix": [
+            "Obligation de pratiquer une religion",
+            "La religion catholique comme religion d'État",
+            "Interdiction de toute croyance religieuse",
+            "Neutralité de l'État vis-à-vis des religions — liberté de conscience"
+          ],
+          "bonne_reponse": 3
+        },
+        {
+          "mot": "Référendum",
+          "choix": [
+            "Élection pour désigner un représentant",
+            "Vote des citoyens par oui ou non sur une question posée par le gouvernement",
+            "Réunion du Parlement en session extraordinaire",
+            "Procédure pour démettre le Président de ses fonctions"
+          ],
+          "bonne_reponse": 1
+        },
+        {
+          "mot": "Maquis",
+          "choix": [
+            "Organisation de résistants en ville",
+            "Corps d'armée régulier de la France Libre",
+            "Réseau de passeurs vers l'Espagne",
+            "Groupes de résistants cachés dans les campagnes et forêts"
+          ],
+          "bonne_reponse": 3
+        },
+        {
+          "mot": "Alternance",
+          "choix": [
+            "Situation où le Président et le PM sont du même parti",
+            "Changement de Premier ministre par le Président",
+            "Passage du pouvoir d'une majorité politique à une autre suite aux élections",
+            "Révision de la Constitution par voie parlementaire"
+          ],
+          "bonne_reponse": 2
+        }
+      ]
+    },
+    "flash": {
+      "titre": "Questions Flash",
+      "emoji": "⚡",
+      "description": "Des questions rapides sur tout le programme",
+      "questions": [
+        {"question": "Comment appelle-t-on les soldats français de la 1ère GM ?", "reponse": "Les Poilus"},
+        {"question": "Qui est assassiné le 28 juin 1914 à Sarajevo ?", "reponse": "L'archiduc François Ferdinand d'Autriche"},
+        {"question": "Quel événement déclenche la 2ème Guerre mondiale ?", "reponse": "L'invasion de la Pologne par Hitler (1er septembre 1939)"},
+        {"question": "Qu'est-ce que le Blitzkrieg ?", "reponse": "La 'guerre éclair' : tactique offensive allemande combinant chars et avions"},
+        {"question": "Qui dirige la France libre depuis Londres ?", "reponse": "Le général de Gaulle"},
+        {"question": "Qu'est-ce que la Shoah ?", "reponse": "Le génocide des Juifs d'Europe par les nazis (~6 millions de morts)"},
+        {"question": "Qu'est-ce que le CNR et qui l'a créé ?", "reponse": "Le Conseil National de la Résistance, créé par Jean Moulin en 1943"},
+        {"question": "Que signifie STO ?", "reponse": "Service du Travail Obligatoire — jeunes Français envoyés en Allemagne"},
+        {"question": "Que se passe-t-il le 6 juin 1944 ?", "reponse": "Le débarquement allié en Normandie (D-Day)"},
+        {"question": "Quelle est la devise de la République française ?", "reponse": "Liberté, Égalité, Fraternité"},
+        {"question": "Qu'est-ce que la laïcité ?", "reponse": "La neutralité de l'État vis-à-vis des religions — liberté de conscience"},
+        {"question": "Que crée le Traité de Maastricht (1992) ?", "reponse": "L'Union Européenne (UE) et la citoyenneté européenne"},
+        {"question": "Qu'est-ce que l'alternance en politique ?", "reponse": "Le passage du pouvoir d'une majorité politique à une autre après une élection"},
+        {"question": "Qu'est-ce que la cohabitation ?", "reponse": "Le Président et le Premier Ministre sont de bords politiques opposés"},
+        {"question": "Quand les femmes obtiennent-elles le droit de vote en France ?", "reponse": "En 1944"}
+      ]
+    },
+    "vrai_faux_transversal": {
+      "titre": "Vrai ou Faux ?",
+      "emoji": "✅",
+      "description": "Teste tes connaissances sur tout le programme",
+      "questions": [
+        {
+          "affirmation": "La bataille de Verdun a lieu en 1916.",
+          "reponse": true,
+          "explication": "Verdun est bien en 1916, symbole de la guerre de tranchées."
+        },
+        {
+          "affirmation": "Le Blitzkrieg est une stratégie de défense.",
+          "reponse": false,
+          "explication": "Le Blitzkrieg est une tactique OFFENSIVE (guerre éclair)."
+        },
+        {
+          "affirmation": "La rafle du Vél d'Hiv est organisée par la police française.",
+          "reponse": true,
+          "explication": "Oui, la police française a exécuté les ordres de Vichy."
+        },
+        {
+          "affirmation": "De Gaulle lance son appel depuis Paris le 18 juin 1940.",
+          "reponse": false,
+          "explication": "L'appel est lancé depuis Londres, pas Paris."
+        },
+        {
+          "affirmation": "Le Traité de Maastricht crée l'Union Européenne.",
+          "reponse": true,
+          "explication": "Exact. Maastricht (1992) crée l'UE et la citoyenneté européenne."
+        },
+        {
+          "affirmation": "La Ve République est créée en 1945.",
+          "reponse": false,
+          "explication": "La Ve République est créée en 1958 par De Gaulle."
+        },
+        {
+          "affirmation": "La laïcité interdit la pratique des religions.",
+          "reponse": false,
+          "explication": "La laïcité garantit la liberté de conscience — elle n'interdit pas les religions."
+        },
+        {
+          "affirmation": "L'Euro est mis en circulation en 2002.",
+          "reponse": true,
+          "explication": "Exact. Les billets et pièces euros arrivent le 1er janvier 2002."
+        },
+        {
+          "affirmation": "Jean Moulin crée le CNR en 1943.",
+          "reponse": true,
+          "explication": "Exact. Jean Moulin unifie la Résistance intérieure au sein du CNR."
+        },
+        {
+          "affirmation": "Les congés payés datent de 1945.",
+          "reponse": false,
+          "explication": "Les congés payés datent de 1936 (Front Populaire de Léon Blum)."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1182 @@
+/* =====================================================
+   BREVET — Feuille de style principale
+   Design moderne, coloré, adapté aux ados
+   ===================================================== */
+
+/* ----- Variables de couleur et de taille ----- */
+:root {
+  --couleur-fond: #f0f4f8;
+  --couleur-carte: #ffffff;
+  --couleur-texte: #2d3436;
+  --couleur-texte-clair: #636e72;
+  --couleur-primaire: #6C5CE7;
+  --couleur-primaire-hover: #5a4bd1;
+  --couleur-succes: #00b894;
+  --couleur-erreur: #e17055;
+  --couleur-avertissement: #fdcb6e;
+  --couleur-bordure: #dfe6e9;
+  --rayon-carte: 16px;
+  --ombre-carte: 0 4px 20px rgba(0,0,0,0.08);
+  --ombre-hover: 0 8px 30px rgba(0,0,0,0.14);
+  --transition: 0.2s ease;
+}
+
+/* ----- Reset & base ----- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* ----- Gestion des écrans (SPA) ----- */
+.ecran {
+  display: none;
+  min-height: 100vh;
+}
+
+.ecran.actif {
+  display: block;
+}
+
+/* =====================================================
+   ÉCRAN 1 : ACCUEIL
+   ===================================================== */
+#ecran-accueil {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  align-items: center;
+  justify-content: center;
+}
+
+#ecran-accueil.actif {
+  display: flex;
+}
+
+.accueil-container {
+  background: white;
+  border-radius: 24px;
+  padding: 3rem 2.5rem;
+  max-width: 420px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  animation: apparaitre 0.5s ease;
+}
+
+@keyframes apparaitre {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.accueil-logo {
+  font-size: 4rem;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.accueil-titre {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.5rem;
+}
+
+.accueil-sous-titre {
+  color: var(--couleur-texte-clair);
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.pseudo-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.pseudo-form label {
+  font-weight: 600;
+  text-align: left;
+  color: var(--couleur-texte);
+}
+
+.pseudo-form input {
+  padding: 0.9rem 1.2rem;
+  border: 2px solid var(--couleur-bordure);
+  border-radius: 12px;
+  font-size: 1.1rem;
+  transition: border-color var(--transition);
+  outline: none;
+}
+
+.pseudo-form input:focus {
+  border-color: var(--couleur-primaire);
+  box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.15);
+}
+
+.accueil-info {
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--couleur-texte-clair);
+}
+
+/* =====================================================
+   BOUTONS
+   ===================================================== */
+.btn-principal {
+  background: linear-gradient(135deg, #6C5CE7, #764ba2);
+  color: white;
+  border: none;
+  padding: 0.85rem 1.8rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition);
+  box-shadow: 0 4px 15px rgba(108, 92, 231, 0.35);
+}
+
+.btn-principal:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(108, 92, 231, 0.5);
+}
+
+.btn-principal:active {
+  transform: translateY(0);
+}
+
+.btn-large {
+  width: 100%;
+  padding: 1.1rem;
+  font-size: 1.1rem;
+}
+
+.btn-secondaire {
+  background: white;
+  color: var(--couleur-primaire);
+  border: 2px solid var(--couleur-primaire);
+  padding: 0.85rem 1.8rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.btn-secondaire:hover {
+  background: var(--couleur-primaire);
+  color: white;
+}
+
+.btn-retour {
+  background: none;
+  border: none;
+  color: var(--couleur-primaire);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  transition: background var(--transition);
+  white-space: nowrap;
+}
+
+.btn-retour:hover {
+  background: rgba(108, 92, 231, 0.1);
+}
+
+.btn-lien {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0.3rem;
+  border-radius: 6px;
+  opacity: 0.7;
+  transition: opacity var(--transition);
+}
+
+.btn-lien:hover {
+  opacity: 1;
+}
+
+/* =====================================================
+   HEADER (dashboard, cours, quiz)
+   ===================================================== */
+.header {
+  background: white;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--couleur-bordure);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.header-gauche {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.header-logo {
+  font-size: 1.6rem;
+}
+
+.header-titre {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--couleur-primaire);
+}
+
+.header-droite {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.header-pseudo {
+  font-weight: 700;
+  color: var(--couleur-texte);
+  font-size: 0.95rem;
+}
+
+/* =====================================================
+   ÉCRAN 2 : DASHBOARD
+   ===================================================== */
+.dashboard-main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 4rem;
+}
+
+/* Barre de progression globale */
+.progression-globale {
+  background: white;
+  border-radius: var(--rayon-carte);
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--ombre-carte);
+}
+
+.progression-texte {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+}
+
+#progression-pct {
+  color: var(--couleur-primaire);
+  font-weight: 800;
+}
+
+.barre-conteneur {
+  background: var(--couleur-fond);
+  border-radius: 99px;
+  height: 10px;
+  overflow: hidden;
+}
+
+.barre-remplissage {
+  height: 100%;
+  background: linear-gradient(90deg, #6C5CE7, #a29bfe);
+  border-radius: 99px;
+  transition: width 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Titres de section */
+.section-titre {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--couleur-texte);
+  margin-bottom: 1rem;
+}
+
+.section-dashboard {
+  margin-bottom: 2.5rem;
+}
+
+/* Grille des chapitres */
+.grille-chapitres {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+/* Carte de chapitre */
+.carte-chapitre {
+  background: white;
+  border-radius: var(--rayon-carte);
+  padding: 1.4rem;
+  cursor: pointer;
+  box-shadow: var(--ombre-carte);
+  transition: transform var(--transition), box-shadow var(--transition);
+  border-left: 5px solid var(--couleur-chapitre, #6C5CE7);
+  position: relative;
+  overflow: hidden;
+}
+
+.carte-chapitre:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ombre-hover);
+}
+
+.carte-chapitre-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.carte-emoji {
+  font-size: 2rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.carte-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.carte-numero {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--couleur-texte-clair);
+  margin-bottom: 0.2rem;
+}
+
+.carte-titre {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--couleur-texte);
+  line-height: 1.3;
+}
+
+.carte-sous-titre {
+  font-size: 0.8rem;
+  color: var(--couleur-texte-clair);
+  margin-top: 0.2rem;
+}
+
+/* Étoiles de score */
+.carte-etoiles {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Mini barre de progression dans carte */
+.carte-barre {
+  height: 6px;
+  background: var(--couleur-fond);
+  border-radius: 99px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+.carte-barre-remplissage {
+  height: 100%;
+  border-radius: 99px;
+  background: var(--couleur-chapitre, #6C5CE7);
+  transition: width 0.5s ease;
+}
+
+/* Badge "terminé" */
+.badge-termine {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  background: var(--couleur-succes);
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.2rem 0.5rem;
+  border-radius: 99px;
+}
+
+/* Grille des jeux */
+.grille-jeux {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+/* Carte de jeu */
+.carte-jeu {
+  background: white;
+  border-radius: var(--rayon-carte);
+  padding: 1.3rem;
+  cursor: pointer;
+  box-shadow: var(--ombre-carte);
+  transition: transform var(--transition), box-shadow var(--transition);
+  text-align: center;
+  border-top: 4px solid var(--couleur-jeu, #6C5CE7);
+}
+
+.carte-jeu:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ombre-hover);
+}
+
+.carte-jeu-emoji {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+.carte-jeu-titre {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--couleur-texte);
+  margin-bottom: 0.3rem;
+}
+
+.carte-jeu-desc {
+  font-size: 0.78rem;
+  color: var(--couleur-texte-clair);
+  line-height: 1.4;
+}
+
+.carte-jeu-score {
+  margin-top: 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--couleur-primaire);
+}
+
+/* =====================================================
+   ÉCRAN 3 : COURS
+   ===================================================== */
+.page-header {
+  background: white;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid var(--couleur-bordure);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.page-header-info {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.page-emoji {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+
+.page-titre {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--couleur-texte);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Contenu de la fiche */
+.cours-contenu {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 6rem;
+}
+
+/* Bloc de section du cours */
+.cours-section {
+  background: white;
+  border-radius: var(--rayon-carte);
+  padding: 1.3rem 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--ombre-carte);
+}
+
+.cours-section-titre {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--couleur-primaire);
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--couleur-fond);
+}
+
+.cours-section ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cours-section li {
+  padding-left: 1.2rem;
+  position: relative;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.cours-section li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--couleur-primaire);
+  font-size: 0.8rem;
+  top: 0.2rem;
+}
+
+/* Bloc vocabulaire */
+.cours-vocabulaire {
+  margin-bottom: 1rem;
+}
+
+.cours-voca-titre {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--couleur-texte);
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.voca-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 0.7rem;
+}
+
+.voca-carte {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  box-shadow: var(--ombre-carte);
+  border-left: 4px solid var(--couleur-avertissement);
+}
+
+.voca-mot {
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--couleur-texte);
+  margin-bottom: 0.3rem;
+}
+
+.voca-definition {
+  font-size: 0.85rem;
+  color: var(--couleur-texte-clair);
+  line-height: 1.5;
+}
+
+/* Bloc dates clés */
+.cours-dates {
+  margin-bottom: 1rem;
+}
+
+.dates-titre {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--couleur-texte);
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.dates-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.date-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: white;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  box-shadow: var(--ombre-carte);
+}
+
+.date-annee {
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--couleur-primaire);
+  white-space: nowrap;
+  min-width: 110px;
+}
+
+.date-evenement {
+  font-size: 0.9rem;
+  color: var(--couleur-texte);
+  line-height: 1.4;
+}
+
+/* Footer du cours avec bouton quiz */
+.cours-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1rem 1.5rem;
+  background: white;
+  border-top: 1px solid var(--couleur-bordure);
+  box-shadow: 0 -4px 15px rgba(0,0,0,0.08);
+  z-index: 10;
+}
+
+/* =====================================================
+   ÉCRAN 4 : QUIZ
+   ===================================================== */
+.quiz-header {
+  background: white;
+  padding: 0.9rem 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  border-bottom: 1px solid var(--couleur-bordure);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.quiz-progression {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.quiz-num {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--couleur-texte-clair);
+  white-space: nowrap;
+}
+
+.quiz-barre {
+  flex: 1;
+}
+
+.quiz-score-live {
+  font-weight: 800;
+  color: var(--couleur-succes);
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+/* Zone principale du quiz */
+.quiz-zone {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* Badge du type */
+.quiz-badge {
+  display: inline-block;
+  background: var(--couleur-fond);
+  color: var(--couleur-texte-clair);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.3rem 0.8rem;
+  border-radius: 99px;
+  align-self: flex-start;
+}
+
+/* Texte de la question */
+.quiz-question {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--couleur-texte);
+  line-height: 1.5;
+  background: white;
+  border-radius: var(--rayon-carte);
+  padding: 1.5rem;
+  box-shadow: var(--ombre-carte);
+}
+
+/* Boutons de réponse (QCM, Vrai/Faux) */
+.quiz-reponses {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.btn-reponse {
+  background: white;
+  border: 2px solid var(--couleur-bordure);
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: var(--couleur-texte);
+}
+
+.btn-reponse:hover:not(:disabled) {
+  border-color: var(--couleur-primaire);
+  background: rgba(108, 92, 231, 0.04);
+  transform: translateX(4px);
+}
+
+.btn-reponse .lettre {
+  background: var(--couleur-fond);
+  color: var(--couleur-texte-clair);
+  font-weight: 800;
+  font-size: 0.85rem;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all var(--transition);
+}
+
+/* États après réponse */
+.btn-reponse.correct {
+  border-color: var(--couleur-succes);
+  background: rgba(0, 184, 148, 0.08);
+  color: var(--couleur-texte);
+}
+
+.btn-reponse.correct .lettre {
+  background: var(--couleur-succes);
+  color: white;
+}
+
+.btn-reponse.incorrect {
+  border-color: var(--couleur-erreur);
+  background: rgba(225, 112, 85, 0.08);
+  color: var(--couleur-texte);
+}
+
+.btn-reponse.incorrect .lettre {
+  background: var(--couleur-erreur);
+  color: white;
+}
+
+.btn-reponse:disabled {
+  cursor: default;
+}
+
+/* Animations feedback */
+@keyframes rebond {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.06); }
+  70%  { transform: scale(0.97); }
+  100% { transform: scale(1); }
+}
+
+@keyframes secousse {
+  0%, 100% { transform: translateX(0); }
+  20%      { transform: translateX(-8px); }
+  40%      { transform: translateX(8px); }
+  60%      { transform: translateX(-5px); }
+  80%      { transform: translateX(5px); }
+}
+
+.btn-reponse.correct  { animation: rebond 0.4s ease; }
+.btn-reponse.incorrect { animation: secousse 0.4s ease; }
+
+/* Bloc feedback */
+.quiz-feedback {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem 1.3rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  box-shadow: var(--ombre-carte);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  animation: apparaitre 0.3s ease;
+}
+
+.quiz-feedback.correct-bg {
+  border-left: 4px solid var(--couleur-succes);
+}
+
+.quiz-feedback.incorrect-bg {
+  border-left: 4px solid var(--couleur-erreur);
+}
+
+#quiz-feedback-icone {
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+/* Bouton suivant */
+.btn-suivant, .btn-verifier {
+  align-self: flex-end;
+  min-width: 150px;
+}
+
+/* ----- Vrai / Faux ----- */
+.vrai-faux-conteneur {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+
+.btn-vf {
+  padding: 1.2rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+  text-align: center;
+  justify-content: center;
+}
+
+/* ----- Chronologie ----- */
+.chrono-consigne {
+  font-size: 0.9rem;
+  color: var(--couleur-texte-clair);
+  font-style: italic;
+}
+
+.chrono-evenements {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.chrono-item {
+  background: white;
+  border: 2px solid var(--couleur-bordure);
+  border-radius: 12px;
+  padding: 0.9rem 1.1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: all var(--transition);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.chrono-item:hover:not(.selectionne):not(.correct):not(.incorrect) {
+  border-color: var(--couleur-primaire);
+  background: rgba(108, 92, 231, 0.04);
+}
+
+.chrono-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--couleur-fond);
+  color: var(--couleur-texte-clair);
+  font-weight: 800;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.chrono-item.selectionne {
+  border-color: var(--couleur-primaire);
+  background: rgba(108, 92, 231, 0.06);
+}
+
+.chrono-item.selectionne .chrono-num {
+  background: var(--couleur-primaire);
+  color: white;
+}
+
+.chrono-item.correct {
+  border-color: var(--couleur-succes);
+  background: rgba(0, 184, 148, 0.08);
+}
+
+.chrono-item.correct .chrono-num {
+  background: var(--couleur-succes);
+  color: white;
+}
+
+.chrono-item.incorrect {
+  border-color: var(--couleur-erreur);
+  background: rgba(225, 112, 85, 0.08);
+}
+
+.chrono-item.incorrect .chrono-num {
+  background: var(--couleur-erreur);
+  color: white;
+}
+
+/* ----- Flash cards ----- */
+.flash-carte {
+  background: white;
+  border-radius: var(--rayon-carte);
+  padding: 2rem;
+  text-align: center;
+  box-shadow: var(--ombre-carte);
+  cursor: pointer;
+  transition: all var(--transition);
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  border: 2px solid var(--couleur-bordure);
+}
+
+.flash-carte:hover {
+  box-shadow: var(--ombre-hover);
+}
+
+.flash-question {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--couleur-texte);
+}
+
+.flash-indice {
+  font-size: 0.85rem;
+  color: var(--couleur-texte-clair);
+}
+
+.flash-reponse {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--couleur-succes);
+  padding: 1rem;
+  background: rgba(0, 184, 148, 0.08);
+  border-radius: 10px;
+  width: 100%;
+  line-height: 1.5;
+  display: none;
+}
+
+.flash-carte.retournee .flash-reponse {
+  display: block;
+}
+
+.flash-carte.retournee .flash-indice {
+  display: none;
+}
+
+.flash-actions {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.btn-flash-oui {
+  background: linear-gradient(135deg, var(--couleur-succes), #00cec9);
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  flex: 1;
+  transition: opacity var(--transition);
+}
+
+.btn-flash-non {
+  background: linear-gradient(135deg, var(--couleur-erreur), #fd79a8);
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  flex: 1;
+  transition: opacity var(--transition);
+}
+
+.btn-flash-oui:hover, .btn-flash-non:hover {
+  opacity: 0.88;
+}
+
+/* ----- Qui suis-je — indices ----- */
+.indices-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.indice-item {
+  background: rgba(108, 92, 231, 0.06);
+  border-left: 3px solid var(--couleur-primaire);
+  border-radius: 0 8px 8px 0;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  animation: apparaitre 0.3s ease;
+}
+
+/* =====================================================
+   ÉCRAN 5 : RÉSULTATS
+   ===================================================== */
+#ecran-resultats {
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+#ecran-resultats.actif {
+  display: flex;
+}
+
+.resultats-container {
+  background: white;
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  max-width: 460px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  animation: apparaitre 0.5s ease;
+}
+
+.resultats-etoiles {
+  font-size: 2.5rem;
+  letter-spacing: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+.resultats-titre {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--couleur-texte);
+  margin-bottom: 0.8rem;
+}
+
+.resultats-score {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--couleur-primaire);
+  margin-bottom: 0.5rem;
+}
+
+.resultats-message {
+  color: var(--couleur-texte-clair);
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.resultats-detail {
+  background: var(--couleur-fond);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  text-align: left;
+  font-size: 0.85rem;
+  color: var(--couleur-texte-clair);
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.resultats-actions {
+  display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* =====================================================
+   UTILITAIRES
+   ===================================================== */
+
+/* Score record dans les cartes */
+.record-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--couleur-avertissement);
+}
+
+/* Toasts / notifications */
+.toast {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #2d3436;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 99px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  z-index: 100;
+  animation: toast-in 0.3s ease;
+}
+
+@keyframes toast-in {
+  from { opacity: 0; transform: translateX(-50%) translateY(10px); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+@media (max-width: 600px) {
+  .grille-chapitres {
+    grid-template-columns: 1fr;
+  }
+  .grille-jeux {
+    grid-template-columns: 1fr 1fr;
+  }
+  .voca-grille {
+    grid-template-columns: 1fr;
+  }
+  .quiz-question {
+    font-size: 1.05rem;
+  }
+  .resultats-container {
+    padding: 2rem 1.3rem;
+  }
+  .vrai-faux-conteneur {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .grille-jeux {
+    grid-template-columns: 1fr;
+  }
+  .flash-actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,328 @@
+[
+  {
+    "id": "ch1",
+    "numero": 1,
+    "titre": "La 1ère Guerre mondiale",
+    "sous_titre": "1914 – 1918",
+    "emoji": "⚔️",
+    "couleur": "#E74C3C",
+    "contenu": [
+      {
+        "titre": "L'élément déclencheur",
+        "points": [
+          "Assassinat de l'archiduc François Ferdinand à Sarajevo le 28 juin 1914",
+          "Enchaînement des alliances → embrasement de toute l'Europe en quelques semaines"
+        ]
+      },
+      {
+        "titre": "Les alliances en présence",
+        "points": [
+          "Triple Entente : France, Royaume-Uni, Russie",
+          "Triple Alliance : Allemagne, Autriche-Hongrie, Empire Ottoman"
+        ]
+      },
+      {
+        "titre": "Le déroulement du conflit",
+        "points": [
+          "1914 : Guerre de mouvement (les armées avancent rapidement)",
+          "1915-1917 : Guerre de tranchées / de position (les lignes se figent)",
+          "1916 : Batailles de Verdun et de la Somme — symboles de la boucherie de la guerre de position",
+          "1917 : Révolution russe → la Russie sort du conflit"
+        ]
+      },
+      {
+        "titre": "Une guerre totale",
+        "points": [
+          "Poilu : nom donné aux soldats français dans les tranchées",
+          "Munitionnette : femme travaillant dans les usines d'armement pour remplacer les hommes partis au front",
+          "Toutes les ressources de la nation (humaines, économiques, psychologiques) sont mobilisées"
+        ]
+      },
+      {
+        "titre": "Le génocide arménien (1915)",
+        "points": [
+          "L'Empire Ottoman organise l'extermination de la population arménienne",
+          "Environ 1,3 million de morts — première violence de masse du XXe siècle"
+        ]
+      },
+      {
+        "titre": "La fin de la guerre",
+        "points": [
+          "Armistice signé le 11 novembre 1918 — fin des combats",
+          "Traité de Versailles : 28 juin 1919 — l'Allemagne reconnue coupable et lourdement sanctionnée"
+        ]
+      }
+    ],
+    "vocabulaire": [
+      {"mot": "Guerre totale", "definition": "Conflit qui mobilise toutes les ressources d'un État (humaines, économiques, technologiques) pour obtenir la victoire."},
+      {"mot": "Poilu", "definition": "Surnom donné aux soldats français dans les tranchées, en référence à leur barbe et leurs cheveux non rasés."},
+      {"mot": "Munitionnette", "definition": "Femme travaillant dans les usines d'armement pour remplacer les hommes partis au front."},
+      {"mot": "Génocide", "definition": "Extermination programmée et systématique d'un groupe humain pour des raisons ethniques, religieuses ou politiques."}
+    ],
+    "dates_cles": [
+      {"date": "28 juin 1914", "evenement": "Assassinat de François Ferdinand à Sarajevo"},
+      {"date": "1914 – 1918", "evenement": "Première Guerre mondiale"},
+      {"date": "1915", "evenement": "Génocide arménien"},
+      {"date": "1916", "evenement": "Batailles de Verdun et de la Somme"},
+      {"date": "11 novembre 1918", "evenement": "Armistice — fin des combats"},
+      {"date": "28 juin 1919", "evenement": "Traité de Versailles"}
+    ]
+  },
+  {
+    "id": "ch2",
+    "numero": 2,
+    "titre": "La 2ème Guerre mondiale",
+    "sous_titre": "1939 – 1945",
+    "emoji": "💥",
+    "couleur": "#E67E22",
+    "contenu": [
+      {
+        "titre": "Le déclenchement",
+        "points": [
+          "Invasion de la Pologne par Hitler le 1er septembre 1939 → début de la 2ème GM",
+          "Le Blitzkrieg (« guerre éclair ») : tactique allemande combinant chars et avions pour percer rapidement les lignes ennemies"
+        ]
+      },
+      {
+        "titre": "Les deux camps",
+        "points": [
+          "L'Axe : Allemagne, Italie, Japon",
+          "Les Alliés : France, Royaume-Uni, puis URSS (1941) et USA (1941)"
+        ]
+      },
+      {
+        "titre": "Le tournant de la guerre",
+        "points": [
+          "Bataille de Stalingrad (1942-1943) : défaite allemande, victoire soviétique décisive — premier grand tournant en faveur des Alliés",
+          "Débarquement en Normandie : 6 juin 1944 → libération progressive de la France"
+        ]
+      },
+      {
+        "titre": "La Shoah",
+        "points": [
+          "Génocide des Juifs d'Europe organisé par les nazis",
+          "Environ 6 millions de Juifs exterminés dans des camps de la mort",
+          "Shoah : terme hébreu signifiant « catastrophe »"
+        ]
+      },
+      {
+        "titre": "La fin du conflit",
+        "points": [
+          "Capitulation de l'Allemagne : 8 mai 1945",
+          "Capitulation du Japon : 2 septembre 1945 (après les bombes atomiques sur Hiroshima et Nagasaki)"
+        ]
+      }
+    ],
+    "vocabulaire": [
+      {"mot": "Blitzkrieg", "definition": "« Guerre éclair ». Tactique militaire offensive utilisant la force combinée des chars et de l'aviation pour percer rapidement les lignes ennemies."},
+      {"mot": "Shoah", "definition": "Terme hébreu signifiant « catastrophe », désignant le génocide des Juifs d'Europe par les nazis (~6 millions de victimes)."},
+      {"mot": "Génocide", "definition": "Extermination programmée et systématique d'un groupe humain pour des raisons ethniques, religieuses ou politiques."}
+    ],
+    "dates_cles": [
+      {"date": "1er sept. 1939", "evenement": "Invasion de la Pologne — début de la 2ème GM"},
+      {"date": "1939 – 1945", "evenement": "Deuxième Guerre mondiale"},
+      {"date": "1942 – 1943", "evenement": "Bataille de Stalingrad — tournant en faveur des Alliés"},
+      {"date": "6 juin 1944", "evenement": "Débarquement en Normandie"},
+      {"date": "8 mai 1945", "evenement": "Capitulation de l'Allemagne — fin de la guerre en Europe"}
+    ]
+  },
+  {
+    "id": "ch3",
+    "numero": 3,
+    "titre": "La France : Défaite, Vichy, Résistance",
+    "sous_titre": "1940 – 1944",
+    "emoji": "🇫🇷",
+    "couleur": "#8E44AD",
+    "contenu": [
+      {
+        "titre": "La défaite de 1940",
+        "points": [
+          "Percée des Ardennes par les chars allemands → effondrement du front français",
+          "Exode : des millions de civils fuient vers le sud",
+          "Armistice signé le 22 juin 1940 → la France est divisée en zone occupée (nord) et zone libre (sud)"
+        ]
+      },
+      {
+        "titre": "Le régime de Vichy",
+        "points": [
+          "Pétain prend le pouvoir et instaure un régime autoritaire depuis Vichy",
+          "Collaboration : aide et coopération active avec l'occupant nazi",
+          "Rafle du Vél d'Hiv (16-17 juillet 1942) : 13 000 Juifs arrêtés à Paris par la police française",
+          "STO (Service du Travail Obligatoire) : des jeunes Français envoyés de force travailler en Allemagne"
+        ]
+      },
+      {
+        "titre": "La Résistance",
+        "points": [
+          "De Gaulle : appel du 18 juin 1940 depuis Londres — refuse la défaite et appelle à continuer le combat",
+          "Il dirige les FFL (Forces Françaises Libres) depuis l'extérieur",
+          "Jean Moulin : crée le CNR (Conseil National de la Résistance) en 1943 pour unifier tous les mouvements",
+          "Maquis : groupes de résistants cachés dans les campagnes et les forêts"
+        ]
+      }
+    ],
+    "vocabulaire": [
+      {"mot": "Collaboration", "definition": "Politique d'aide et de coopération avec l'occupant nazi, menée par le régime de Vichy."},
+      {"mot": "Résistance", "definition": "Action menée contre l'occupant nazi et le régime de Vichy, à l'intérieur (maquis) ou à l'extérieur (FFL)."},
+      {"mot": "FFL", "definition": "Forces Françaises Libres — armée de volontaires créée par De Gaulle à Londres après l'appel du 18 juin 1940."},
+      {"mot": "CNR", "definition": "Conseil National de la Résistance — créé en 1943 par Jean Moulin pour unifier tous les mouvements de résistance intérieure."},
+      {"mot": "Maquis", "definition": "Lieu isolé (montagne, forêt) servant de refuge et de base d'opérations aux résistants."},
+      {"mot": "STO", "definition": "Service du Travail Obligatoire — jeunes Français envoyés de force travailler en Allemagne."}
+    ],
+    "dates_cles": [
+      {"date": "22 juin 1940", "evenement": "Armistice — début du régime de Vichy"},
+      {"date": "18 juin 1940", "evenement": "Appel du général de Gaulle depuis Londres"},
+      {"date": "16-17 juil. 1942", "evenement": "Rafle du Vél d'Hiv — 13 000 Juifs arrêtés"},
+      {"date": "1943", "evenement": "Jean Moulin crée le CNR"},
+      {"date": "6 juin 1944", "evenement": "Débarquement — début de la libération"}
+    ]
+  },
+  {
+    "id": "ch4",
+    "numero": 4,
+    "titre": "La Construction Européenne",
+    "sous_titre": "De 1951 à aujourd'hui",
+    "emoji": "🇪🇺",
+    "couleur": "#2980B9",
+    "contenu": [
+      {
+        "titre": "Les origines",
+        "points": [
+          "1951 : Création de la CECA (Communauté Européenne du Charbon et de l'Acier) — 6 pays fondateurs",
+          "Objectif : rendre la guerre impossible en liant économiquement les anciens ennemis"
+        ]
+      },
+      {
+        "titre": "Les grandes étapes",
+        "points": [
+          "1957 : Traité de Rome → création de la CEE (Communauté Économique Européenne) — marché commun entre 6 pays",
+          "1962 : PAC (Politique Agricole Commune) — aide financière aux agriculteurs européens",
+          "1987 : Programme Erasmus — mobilité des étudiants entre pays européens",
+          "1992 : Traité de Maastricht → naissance de l'UE et de la citoyenneté européenne",
+          "2002 : Mise en circulation de l'Euro — monnaie unique dans la zone euro"
+        ]
+      },
+      {
+        "titre": "L'Union Européenne aujourd'hui",
+        "points": [
+          "27 États membres (depuis le Brexit en 2020)",
+          "Citoyenneté européenne : libre circulation, droit de vote aux élections européennes",
+          "FEDER : Fonds Européen de Développement Régional — réduit les inégalités entre régions",
+          "L'UE est un grand pôle de puissance aux côtés des États-Unis et de la Chine"
+        ]
+      }
+    ],
+    "vocabulaire": [
+      {"mot": "CEE", "definition": "Communauté Économique Européenne — créée en 1957 par le Traité de Rome, elle instaure un marché commun entre 6 pays."},
+      {"mot": "UE", "definition": "Union Européenne — organisation politique et économique regroupant 27 États, succédant à la CEE en 1992."},
+      {"mot": "Traité de Maastricht", "definition": "Signé en 1992, il crée l'Union Européenne, la citoyenneté européenne et prévoit la monnaie unique (l'Euro)."},
+      {"mot": "FEDER", "definition": "Fonds Européen de Développement Régional — aide financière pour réduire les inégalités entre régions d'Europe."},
+      {"mot": "Erasmus", "definition": "Programme d'échange permettant aux étudiants de faire une partie de leurs études dans un autre pays européen."}
+    ],
+    "dates_cles": [
+      {"date": "1951", "evenement": "Création de la CECA (6 pays fondateurs)"},
+      {"date": "1957", "evenement": "Traité de Rome — création de la CEE"},
+      {"date": "1962", "evenement": "PAC — aide aux agriculteurs"},
+      {"date": "1987", "evenement": "Programme Erasmus"},
+      {"date": "1992", "evenement": "Traité de Maastricht — naissance de l'UE"},
+      {"date": "2002", "evenement": "Mise en circulation de l'Euro"}
+    ]
+  },
+  {
+    "id": "ch5",
+    "numero": 5,
+    "titre": "La Ve République",
+    "sous_titre": "Et la vie politique française",
+    "emoji": "🏛️",
+    "couleur": "#27AE60",
+    "contenu": [
+      {
+        "titre": "La naissance de la Ve République",
+        "points": [
+          "1958 : De Gaulle crée une nouvelle Constitution pour résoudre la crise algérienne",
+          "La Constitution est approuvée par Référendum (vote des citoyens par oui ou non)",
+          "Constitution : texte fondamental qui précise le fonctionnement de l'État"
+        ]
+      },
+      {
+        "titre": "L'élection du Président",
+        "points": [
+          "Depuis 1962 : le Président est élu au suffrage universel direct (vote de tous les citoyens majeurs)",
+          "Avant 1962 : il était élu par les parlementaires"
+        ]
+      },
+      {
+        "titre": "La vie politique",
+        "points": [
+          "Alternance : passage du pouvoir d'une majorité politique à une autre suite aux élections",
+          "Exemple : élection du socialiste François Mitterrand en 1981 — première alternance de la Ve République",
+          "Cohabitation : le Président et le Premier ministre appartiennent à des bords politiques opposés",
+          "Exemple : Mitterrand (gauche) et Chirac (droite) en 1986"
+        ]
+      }
+    ],
+    "vocabulaire": [
+      {"mot": "Référendum", "definition": "Vote par lequel les citoyens répondent par « oui » ou « non » à une question posée par le gouvernement ou le Président."},
+      {"mot": "Alternance", "definition": "Passage du pouvoir d'une majorité politique (ex: la gauche) à une autre (ex: la droite) suite à des élections."},
+      {"mot": "Cohabitation", "definition": "Situation où le Président de la République et son Premier ministre appartiennent à des partis politiques opposés."},
+      {"mot": "Suffrage universel", "definition": "Droit de vote accordé à tous les citoyens majeurs (hommes et femmes depuis 1944 en France)."}
+    ],
+    "dates_cles": [
+      {"date": "1958", "evenement": "Création de la Ve République — nouvelle Constitution"},
+      {"date": "1962", "evenement": "Élection du Président au suffrage universel direct"},
+      {"date": "1981", "evenement": "1ère alternance — élection de François Mitterrand (gauche)"},
+      {"date": "1986", "evenement": "1ère cohabitation — Mitterrand (gauche) + Chirac (droite)"}
+    ]
+  },
+  {
+    "id": "ch6",
+    "numero": 6,
+    "titre": "EMC : Valeurs, Principes & Droits",
+    "sous_titre": "Le socle républicain",
+    "emoji": "⚖️",
+    "couleur": "#16A085",
+    "contenu": [
+      {
+        "titre": "Le socle républicain",
+        "points": [
+          "Devise : Liberté, Égalité, Fraternité",
+          "Laïcité : l'État ne finance ni ne favorise aucune religion — liberté de conscience pour tous",
+          "La République est Indivisible (loi identique partout), Démocratique (pouvoir au peuple) et Sociale (réduction des inégalités)",
+          "Symboles : drapeau tricolore, Marianne, La Marseillaise, 14 juillet (fête nationale)"
+        ]
+      },
+      {
+        "titre": "Justice et égalité",
+        "points": [
+          "Discrimination : traitement injuste fondé sur un critère illégal (origine, sexe, handicap...)",
+          "Peine pour discrimination : 3 ans de prison et 45 000 € d'amende",
+          "Justice des mineurs : avant 13 ans, pas de responsabilité pénale pleine — l'éducation prime sur la punition",
+          "PJJ (Protection Judiciaire de la Jeunesse) : aide les jeunes à comprendre leur faute",
+          "Parité : obligation d'avoir 50% de femmes et 50% d'hommes sur les listes électorales"
+        ]
+      },
+      {
+        "titre": "Les grandes avancées sociales",
+        "points": [
+          "1936 (Front Populaire, Léon Blum) : congés payés + semaine de 40 heures + conventions collectives",
+          "1945 : création de la Sécurité Sociale — système de solidarité (on cotise quand on travaille, on reçoit des aides quand on est malade ou à la retraite)",
+          "Principe 'À travail égal, salaire égal' : égalité salariale homme/femme",
+          "Plafond de verre : barrière invisible empêchant les femmes d'accéder aux postes les plus élevés"
+        ]
+      }
+    ],
+    "vocabulaire": [
+      {"mot": "Laïcité", "definition": "Principe selon lequel l'État ne finance ni ne favorise aucune religion — liberté de conscience et de croyance pour tous."},
+      {"mot": "Discrimination", "definition": "Traitement injuste d'une personne en raison d'un critère illégal : origine, sexe, handicap, religion..."},
+      {"mot": "Parité", "definition": "Obligation d'avoir autant de femmes que d'hommes (50/50) sur les listes électorales."},
+      {"mot": "Plafond de verre", "definition": "Barrière invisible (obstacles sociaux et culturels) empêchant les femmes d'accéder aux postes les plus élevés."},
+      {"mot": "Sécurité Sociale", "definition": "Système de solidarité nationale créé en 1945 : on cotise quand on travaille, on reçoit des aides en cas de maladie, chômage ou retraite."},
+      {"mot": "PJJ", "definition": "Protection Judiciaire de la Jeunesse — organisme qui aide les jeunes à comprendre et réparer leurs fautes."}
+    ],
+    "dates_cles": [
+      {"date": "1936", "evenement": "Front Populaire — congés payés, semaine de 40h"},
+      {"date": "1944", "evenement": "Droit de vote accordé aux femmes en France"},
+      {"date": "1945", "evenement": "Création de la Sécurité Sociale"}
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+# Fichiers Claude Code
+.claude/
+claude.md
+
+# Sources brutes (documents Word)
+sources/
+
+# Système
+.DS_Store
+Thumbs.db
